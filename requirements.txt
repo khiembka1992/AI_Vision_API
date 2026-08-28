@@ -1,0 +1,34 @@
+# AI_Vision_API runtime dependencies
+#
+# The project targets CPU or GPU hosts. These pins install CPU-only PyTorch
+# wheels so the service and its models import and run without a GPU. On a
+# machine with CUDA, replace the torch/torchvision lines with the matching
+# CUDA build from https://pytorch.org.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# --- Web service (service.py) ---
+fastapi
+uvicorn[standard]
+
+# --- Core scientific / imaging stack ---
+numpy<2
+pillow
+pyyaml
+scipy
+matplotlib
+tqdm
+filelock
+
+# --- Deep learning (CPU builds) ---
+torch
+torchvision
+
+# --- YOLO models: ObjectDetection / OBB / Segmentation / Classification ---
+ultralytics
+
+# --- Defect / anomaly detection (SuperSimpleNet) ---
+albumentations
+
+# --- OCR text recognition (OCR.py) ---
+paddlepaddle
+paddleocr

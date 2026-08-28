@@ -1,0 +1,28 @@
+# Python virtual environment (created by .cursor/install.sh)
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Runtime artifacts written by the service into the working directory
+detect_image.png
+detect_result.png
+obb_image.png
+obb_result.png
+segment_image.png
+segment_result.png
+classify_image.png
+classify_result.png
+defect_image.png
+defect_result.png
+defect_heatmap.png
+ocr_image.png
+ocr_result.png
+shared_data.json
+shared_data.json.lock
+
+# Downloaded model weights / local test assets
+*.pt
+test_bus.jpg
+yolo11n.pt
