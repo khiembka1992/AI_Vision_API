@@ -1,0 +1,17 @@
+{
+  "name": "AI_Vision_API",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "api-server",
+      "command": ".venv/bin/python -m uvicorn service:app --host 127.0.0.1 --port 8888 --workers 1 --no-access-log",
+      "description": "AI_Vision_API FastAPI inference service (POST /api/inference, /api/inference_batch)."
+    }
+  ],
+  "ports": [
+    {
+      "name": "api",
+      "port": 8888
+    }
+  ]
+}
